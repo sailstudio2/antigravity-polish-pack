@@ -1,0 +1,42 @@
+{
+    "name": "antigravity-polish-pack",
+    "displayName": "Polish Language Pack for Antigravity IDE",
+    "description": "Pełne spolszczenie dla Antigravity IDE z tłumaczeniem unikalnych komponentów.",
+    "version": "1.0.4",
+    "publisher": "sailstudio",
+    "homepage": "https://sailstudio.com/",
+    "bugs": {
+        "url": "https://sailstudio.com/"
+    },
+    "icon": "icon.png",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/sailstudio2/antigravity-polish-pack.git"
+    },
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Language Packs"
+    ],
+    "contributes": {
+        "localizations": [
+            {
+                "languageId": "pl",
+                "languageName": "Polish",
+                "localizedLanguageName": "Polski",
+                "translations": [
+                    {
+                        "id": "vscode",
+                        "path": "./translations/main.i18n.json"
+                    },
+                    {
+                        "id": "google.antigravity",
+                        "path": "./translations/antigravity.pl.json"
+                    }
+                ]
+            }
+        ]
+    },
+    "license": "MIT"
+}
