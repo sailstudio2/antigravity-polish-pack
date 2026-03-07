@@ -52,3 +52,8 @@ Jeśli masz rozpakowany folder z rozszerzeniem (np. `antigravity-polish-pack-X.X
 Jeśli zauważysz błąd w tłumaczeniu lub nieprzetłumaczony fragment, zgłoś to w [repozytorium GitHub](https://github.com/sailstudio2/antigravity-polish-pack) lub na naszej stronie internetowej: [sailstudio.com](https://sailstudio.com/)
 
 **Stworzone z ❤️ dla społeczności programistów Antigravity przez [SailStudio](https://sailstudio.com/).**
+
+---
+
+## ☕ Wsparcie
+Jeśli ta aplikacja okazała się przydatna, możesz wesprzeć twórcę przez PayPal: **sailstudio.com@gmail.com** (5$ lub inna kwota według uznania). Dziękujemy! 
